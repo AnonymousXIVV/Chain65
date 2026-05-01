@@ -1,0 +1,508 @@
+
+> chain-iq-frontend@0.1.0 start
+> PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true DISABLE_ESLINT_PLUGIN=true WDS_SOCKET_PORT=443 react-scripts start
+
+Attempting to bind to HOST environment variable: 0.0.0.0
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: https://cra.link/advanced-config
+
+(node:162) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:162) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[HStarting the development server...
+
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+Attempted import error: 'withdraw' is not exported from '../../api' (imported as 'withdraw').
+[1m[31mERROR[39m[22m in [1m./src/user/components/Modals.js[39m[22m [1m[32m2008:12-20[39m[22m
+[1mexport 'withdraw' (imported as 'withdraw') was [1m[31mnot found[39m[22m[1m in '../../api' (possible exports: [1m[32mCLIENT_TOKEN_KEY, authLogin, authLogoutEverywhere, authMe, authRegister, cardBlock, cardFreeze, cardSetLimits, cardSetPin, changeAccountPassword, clearClientToken, deposit, getCardData, getClientDepositAddresses, getClientMessages, getClientPreferences, getCryptoData, getKycStatus, getLead, getNotifications, getTradfiAssets, getTransactionData, getTransactionsPage, getUserSettings, markAllNotificationsRead, markClientMessagesRead, onSessionExpired, purgeLegacyClientStorage, readClientToken, requestCard, sendClientMessage, setClientPreferences, submitKyc, submitTrade, submitWithdrawal, updateLead[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.31.77.162:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
